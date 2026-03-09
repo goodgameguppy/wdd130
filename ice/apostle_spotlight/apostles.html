@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        body {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+        }
+        div {
+            background:url("images/christus.webp");
+            width: 950px;
+            height: 750px;
+            border: black solid 10px;
+            border-radius: 5%;
+            background-position: -384px -9px;
+        }
+        #president {
+            border: white solid 10px;
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            margin: 15px;
+        }
+        .presidency {
+            border: white solid 10px;
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            margin: 15px;
+        }
+        .apostle {
+            border: white solid 7px;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+        }
+        .apostle_row {
+            
+            display: grid;
+            grid-template-columns: repeat(4, minmax(100px, 1fr));
+            gap: 10px;
+            justify-items: center;
+            align-items: center;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        h1 {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h2 {
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .apostle:hover {
+            border: 0px;
+            scale: 1.1;
+        }
+        #president:hover {
+            border: 0px;
+            scale: 1.1;
+            margin: 24.5px;
+        }
+        .presidency:hover {
+            border: 0px;
+            scale: 1.1;
+            margin: 24.65px;
+        }
+
+    </style>
+</head>
+<body>
+   <div>
+    <h1>First Presidency</h1>
+    <section>
+        <img class="presidency" src="images/eyring.webp" alt="President Eyring">
+        <img id="president" src="images/oaks.webp" alt="President Oaks">
+        <img class="presidency" src="images/christofferson.webp" alt="President Christofferson">
+    </section>
+        <h2>Quorum of the Twelve Apostles</h2>
+        <section class="apostle_row">
+        <img class="apostle" src="images/holland.webp" alt="Elder Holland">
+        <img class="apostle" src="images/uchtdorf.webp" alt="Elder Uchtdorf">
+        <img class="apostle" src="images/bednar.webp" alt="Elder Bednar">
+        <img class="apostle" src="images/cook.webp" alt="Elder Cook">
+        <img class="apostle" src="images/anderson.webp" alt="Elder Anderson">
+        <img class="apostle" src="images/rasband.webp" alt="Elder Rasband">
+        <img class="apostle" src="images/stevenson.webp" alt="Elder Stevenson">
+        <img class="apostle" src="images/renlund.webp" alt="Elder Renlund">
+        <img class="apostle" src="images/gong.webp" alt="Elder Gong">
+        <img class="apostle" src="images/soares.webp" alt="Elder Soares">
+        <img class="apostle" src="images/kearon.webp" alt="Elder Kearon">
+        <img class="apostle" src="images/causse.webp" alt="Elder Causse">
+        </section>
+   </div>
+</body>
+</html>

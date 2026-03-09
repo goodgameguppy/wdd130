@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Brush+Script&family=Pontano+Sans:wght@300..700&family=Spicy+Rice&display=swap');
+
+.pontano-sans-normal {
+  font-family: "Pontano Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.spicy-rice-regular {
+  font-family: "Spicy Rice", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.top {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 70px;
+    padding-top: 40px;
+}
+
+html{
+    display: table;
+    margin: auto;
+}
+
+body {
+    background-color: #F9FEFF;
+    width: 1000px;    
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    font-family: "Pontano Sans";
+    margin-right: auto;
+    margin-left: 50px;
+} 
+
+#meandkaelin {
+    width: 300px;
+    height: auto;
+    margin-left: 306px;
+    margin-top: -251px;
+    margin-bottom: -75px;
+}
+
+nav {
+    position: right;
+    font-family: "Pontano Sans";
+    margin-right: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: .8em;
+    padding: 20px 40px;
+}
+
+nav a:not(:last-child) {
+  border-right: 1px solid #ccc;
+}
+
+a:hover {
+    background-color: lightgrey;
+}
+
+h1 {
+    max-width: 400px;
+    margin-left: 50px;
+    font-family: "Spicy Rice";
+    font-size: 1.8em;
+}
+
+.toppar {
+    max-width: 350px;
+    margin-left: 50px;
+    font-family: "Pontano Sans";
+    margin-bottom: 30px;
+}
+
+.aboutme {
+    margin-left: 150px;
+    margin-top: 40px;
+    width: 75px;
+    background-color: #303234;
+    border-radius: 15px;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-family: "Pontano Sans";
+    color: white
+}
+
+.aboutme:hover {
+    background-color: lightgrey;
+    color: black;
+}
+
+.middle {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 50px;
+    place-items: center;
+    margin: 50px;
+    text-align: center;
+}
+
+.middle a {
+    font-family: "Spicy Rice";
+    font-weight: 200;
+    font-size: 1.5em;
+    background-color: #303234;
+    color: white;
+    width: 75px;
+    padding: 2px 45px;
+    border-radius: 15px;
+    text-decoration: none;
+}
+
+.middle a:hover {
+    background-color: lightgrey;
+    color: black;
+}
+
+.middle p {
+    font-family: "Pontano Sans";
+}
+
+#section1 {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+#section2 {
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+
+#section3 {
+    grid-column: 3/4;
+    grid-row: 1/2;
+}
+
+#bottom {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    grid-template-rows: 300px 150px;
+    margin-top: -200px;
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 0px;
+}
+
+#bottom h2 {
+    grid-row: 1/2;
+    grid-column: 1/2;
+    font-family: "Spicy Rice";
+    margin-left: 50px;
+    margin-top: -69px
+}
+
+#bottom p {
+    grid-row: 2/3;
+    grid-column: 1/2;
+    font-family: "Pontano Sans";
+    margin-left: 50px;
+    margin-top: -350px;
+}
+
+form {
+    grid-column: 2/3;
+    margin-left: 169px;
+    grid-row: 1/2;
+    margin-top: 60px;
+    font-family: "Pontano Sans";
+    background-color: #303234;
+    padding-left: 50px;
+    margin-right: 50px;
+    padding-right: 50px;
+    border-radius: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+input {
+    margin-bottom: 10px;
+}
+
+footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #eee;
+
+}
+
+footer h3{
+    padding: 50px 0;
+    border-bottom: 1px solid #ccc;
+    max-width: fit-content;
+}
+
+
